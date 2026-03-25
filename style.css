@@ -1,0 +1,152 @@
+:root{
+    --primary:#2563EB;
+    --accent:#F59E0B;
+    --text:#1F2937;
+    --background :#F9FAFB;
+    --white:#FFFFFF;
+}
+*{
+    margin :0;
+    padding :0;
+    box-sizing:border-box;
+}
+body{
+font-family:'Poppins',sans-serif;
+background:var(--background);
+color: var(--text);
+line-height: 1.6;
+}
+/*header*/
+header{
+position: sticky;
+background:var(--white);
+text-align: center ;
+width: 100%;
+box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+}
+.nav{
+max-width:1200px;
+margin:0 auto;
+padding: 15px 20px;
+display:flex;
+justify-content:spacce-bettweeeeen;
+align-items:center;
+border-radius: 100px;
+/*menu*/
+}
+
+.menu a{
+    text-decoration: none;
+    color:var(--white);
+   background-color: rgb(179, 181, 207);
+   border-radius: 30px;
+}
+/*section*/
+
+section{
+padding:var(--primary);
+padding: 100px 20px;
+text-align: center;
+}
+/*profile*/
+.profile-photo{
+    border-radius: 10%;
+   
+}
+
+
+/*skills*/
+
+.progress-bar{
+color: var(--text);
+border-radius: 20px;
+background-color: #ddd;
+}
+/*projects*/
+.projets-grid{
+    display: grid;
+    grid-template-columns:(auto-fit,minmax(300px,1fr));
+flex-wrap: wrap;
+gap: 20px;
+}
+
+.project-card{
+    background: var(--text);
+border-radius: 10px;
+overflow: hidden;
+width: calc(33.33% - 20px);
+transition: 0.3s;
+box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+transform:translate(-10px);
+
+}
+.project-card img{
+width: 100%;
+}
+/*tags*/
+
+.tags{
+    background: var(--primary);
+color: var(--white);
+padding: 5px ;
+border-radius: 8px;
+margin: 2px;
+display: inline-block;
+}
+/*form*/
+
+input,textarea{
+    padding: 10px;
+
+
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+button{
+    background: var(--primary);
+    color: var(--white);
+    border: none;
+    padding: 10px;
+    border-radius: 0%;
+    margin: auto;
+    cursor: pointer;
+    transition: 0.3s;
+    border-radius: 7px;
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background: var(--text);
+    color: var(--white);
+    
+}
+
+a{
+    text-decoration: none;
+    color: var(--white);
+}
+
+hr,li{
+    margin: 20px auto;
+    border: none;
+    border-radius: 8px;
+    border-top: 1px solid var(--accent);
+}
+
+@font-face {
+    font-family: 'Manrope';
+    src: url('fonts/Manrope-Regular.ttf');
+}
+
+p {
+    font-family: 'Manrope', sans-serif;
+    font-size: 1.5em;
+    text-align: justify;
+}
+
